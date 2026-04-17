@@ -1,4 +1,3 @@
-# hng14-devops
 # HNG14 DevOps — Go REST API
 
 A simple REST API written in Go, served behind Nginx, and managed with systemd.
