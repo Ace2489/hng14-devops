@@ -11,7 +11,7 @@ A simple REST API written in Go, served behind Nginx, and managed with systemd.
 ```bash
 git clone https://github.com/Ace2489/hng14-devops.git
 cd hng14-devops
-go run ./server
+go run ./main.go
 ```
 
 The server starts on `http://localhost:3000`.
